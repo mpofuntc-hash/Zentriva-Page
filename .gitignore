@@ -1,0 +1,5 @@
+# Added during workspace setup
+node_modules/
+.env
+.env.*.local
+.env.local
